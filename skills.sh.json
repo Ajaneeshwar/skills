@@ -1,0 +1,43 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Protocol & Strategy",
+      "description": "Measure first, establish the A/A noise floor, and coordinate product-wide optimization.",
+      "skills": [
+        "perf-baseline",
+        "optimize-product"
+      ]
+    },
+    {
+      "title": "Application Performance",
+      "description": "Database plans, APIs, background jobs, containers, memory/CPU, and frontend speed.",
+      "skills": [
+        "optimize-database",
+        "optimize-api",
+        "optimize-background-jobs",
+        "optimize-containers",
+        "optimize-memory-cpu",
+        "optimize-frontend"
+      ]
+    },
+    {
+      "title": "Cost Optimization",
+      "description": "Cut LLM token spend and cloud bills from real billing and evaluation evidence.",
+      "skills": [
+        "optimize-llm-cost",
+        "optimize-cloud-cost"
+      ]
+    },
+    {
+      "title": "Codebase & Context",
+      "description": "Delete dead code and retired feature flags safely, speed up flaky test suites, and prune bloated agent docs by blinded ablation.",
+      "skills": [
+        "prune-agent-context",
+        "reduce-codebase",
+        "speed-up-tests"
+      ]
+    }
+  ]
+}
